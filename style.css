@@ -1,0 +1,71 @@
+body{
+  margin: 0;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1c0057, #6a4b7e);
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+h1{
+  color: white;
+  bottom: 2000px;
+}
+form{
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 7px rgba(0,0,0,0.1);
+  width: 300px;
+}
+input{
+  width: 100%;
+  padding: 10px;
+  border: 2px solid lightgrey;
+  box-sizing: border-box;
+  border-radius: 5px;
+}
+input:focus{
+  border-color: blue;
+  outline: none;
+}
+input.invalid{
+  border-color: red !important;
+}
+input.valid{
+  border-color: green !important;
+}
+button{
+  background-color: darkblue;
+  color: white;
+  padding: 10px 20px;
+  width: 100%;
+  margin-top: 10px;
+  border-radius: 5px;
+  border-color: darkblue;
+  cursor: pointer;
+}
+button:hover{
+  background-color: lightblue;
+  border-color: lightblue;
+}
+#errorMessage{
+  color: red;
+  font-size: 12px;
+  display: block;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+#daftar{
+  list-style: none;
+  padding: 0;
+  width: 350px;
+  margin-top: 20px;
+}
+#daftar li{
+  margin-bottom: 8px;
+  color: darkgrey;
+  background: white;
+  border-radius: 5px;
+  padding: 10px;
+}
